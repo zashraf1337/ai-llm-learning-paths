@@ -165,7 +165,7 @@
     <p>A practical, project-first guide across seven tracks — <b>Foundations</b>, <b>Red-teaming / LLM security</b>, <b>AI Engineer (agentic apps)</b>, <b>Coding Agents</b>, <b>Building &amp; fine-tuning models</b>, <b>Infra &amp; MLOps</b>, and <b>AI researcher</b> — for anyone moving into AI/LLM work. Every resource lists the goal, what you build, cost and time, and an honest read on how useful it is. Each track also has <b>prove-it projects</b> and <b>competitions</b> to showcase and validate your skills. Career and demand notes are general observations worth checking against current job postings. Progress is saved in your browser where supported.</p>
     <div class="meta-line">
       <span class="tag">7 tracks</span>
-      <span class="tag">~94 resources · 22 projects · 16 competitions</span>
+      <span class="tag">~94 resources · 22 projects · 17 competitions</span>
       <span class="tag">Free &amp; paid options</span>
       <span class="tag">Verified &amp; updated Oct 2026</span>
     </div>
@@ -326,7 +326,8 @@ const COMPETITIONS = {
   coding:[
     {name:"Konwinski Prize (K Prize)",host:"Andy Konwinski · Kaggle",url:"https://www.kaggle.com/competitions/konwinski-prize",tag:"Concluded",tc:"past",prize:"$1M pool",level:"Advanced",what:"A $1M prize for an open-source agent that resolves 90% of brand-new, contamination-free GitHub issues (a fresh SWE-bench test set collected after the deadline).",note:"Round One is over and the $1M grand prize went unclaimed — the top entry resolved about 5.8% of held-out issues, which is the most honest number in this field. Only the $100k leaderboard prizes paid out. A sequel is hinted at but unannounced as of Sep 2026, so don't plan around one."},
     {name:"SWE-bench (Verified) leaderboard",host:"Princeton et al.",url:"https://www.swebench.com/",tag:"Ongoing",tc:"live",prize:"Ranking",level:"Intermediate→Advanced",what:"Submit a coding agent and rank it on resolving real GitHub issues — the field's standard scoreboard.",note:"Also in the course list as a benchmark; as a competition it's the number employers recognize. The Bash Only board is the fairest read (same scaffold for everyone). Terminal-Bench 4.0 and SWE-rebench are the live complements; Aider Polyglot has stalled."},
-    {name:"Badger Code — open-weight coding agents",host:"Kaggle (community)",url:"https://www.kaggle.com/competitions/OpenAgent-Coding",tag:"Open",tc:"live",prize:"Kudos only",level:"Intermediate→Advanced",what:"Build the best coding agent you can from open-weight models within a 96GB VRAM budget, scored on Terminal-Bench tasks minus a token penalty via the Harbor harness.",note:"New Sep 2026. No cash, which is rather the point — the constraint makes it genuinely learner-accessible, and an efficient open-weight agent is a strong portfolio artifact. Runs to roughly Dec 2026."}
+    {name:"Badger Code — open-weight coding agents",host:"Kaggle (community)",url:"https://www.kaggle.com/competitions/OpenAgent-Coding",tag:"Open",tc:"live",prize:"Kudos only",level:"Intermediate→Advanced",what:"Build the best coding agent you can from open-weight models within a 96GB VRAM budget, scored on Terminal-Bench tasks minus a token penalty via the Harbor harness.",note:"New Sep 2026. No cash, which is rather the point — the constraint makes it genuinely learner-accessible, and an efficient open-weight agent is a strong portfolio artifact. Runs to roughly Dec 2026."},
+    {name:"Gemma 4 Developer Agent Competition",host:"Google DeepMind · Kaggle",url:"https://www.kaggle.com/competitions/gemma-4-developer-agent",tag:"Live",tc:"live",prize:"$100k pool",level:"Advanced",what:"Post-train an open Gemma 4 model into an autonomous software-engineering agent that navigates real repos and drafts fixes offline on a single accelerator, scored SWE-bench-style (patch PASS/FAIL).",note:"New Sep 2026; closes 2 Dec 2026, with an optional paper track (by 12 Nov) sharing a $35k pool. Ties post-training, agent-harness design, and coding-agent evals into one of the most complete challenges running."}
   ],
   build:[
     {name:"AI Mathematical Olympiad (AIMO)",host:"XTX Markets · Kaggle",url:"https://aimoprize.com/",tag:"Recurring",tc:"",prize:"$10M+ program",level:"Advanced",what:"A multi-year, multimillion-dollar Kaggle program to build models that solve national-olympiad-level math — heavy on reasoning, fine-tuning, and RL.",note:"Progress Prizes run in rounds; check the current one. A serious proving ground for reasoning-model builders."},
@@ -690,6 +691,11 @@ const ROLES = {
 
 const UPDATES = [
   // NEWEST FIRST — the monthly refresh prepends a new {date, title, items:[...]} entry directly below this line.
+  {date:"2026-10-13", title:"Manual refresh — added the Gemma 4 coding-agent competition", items:[
+    "Coding Agents: added Google DeepMind's Gemma 4 Developer Agent Competition on Kaggle ($100k pool — $65k main + $35k paper track): post-train an open Gemma 4 model into an offline SWE agent, scored SWE-bench-style. Closes 2 Dec 2026.",
+    "Competitions re-verified: ARC Prize 2026 still open (ARC-AGI-2/-3 close ~2 Nov 2026, ~20 days out); Kaggle Getting Started + LLM Classification Finetuning still live; the AI Agent Security multi-step tool-attacks contest has ended.",
+    "Scanned all 7 tracks: course, role, and pricing data unchanged since the 6 Oct run (DeepLearning.AI's new Cerebras fast-inference short course noted but left out as too vendor-specific). Not career or financial advice."
+  ]},
   {date:"2026-10-06", title:"Checked - no material changes", items:[
     "Scanned all 7 tracks and role data; nothing notable this month. Re-verified on official pages: AIRTP+ is on-demand at ~$1,199 (no live cohort), and OffSec AI-300 (OSAI+) starts at ~$1,749. Role and salary ranges are unchanged and still approximate - verify for yourself; not career or financial advice."
   ]},
